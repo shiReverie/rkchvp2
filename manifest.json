@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Analet",
+  "version": "1.0",
+  "permissions": [ "activeTab" ],
+  "content_scripts": [
+    {
+      "matches": [ "<all_urls>" ],
+      "js": [ "control.js" ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [ "analet_stand.gif", "analet_walk.gif" ],
+      "matches": [ "<all_urls>" ]
+    }
+  ]
+}

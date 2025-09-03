@@ -1,0 +1,10 @@
+body {
+    font-family: sans-serif;
+    padding: 10px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    margin: 5px;
+}
